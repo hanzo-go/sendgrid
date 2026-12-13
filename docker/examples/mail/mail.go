@@ -3,7 +3,7 @@ package main
 import (
   "os"
   "fmt"
-  "github.com/hanzoai/sendgrid-go"
+  "hanzo.ai/sendgrid-go"
   "log"
 )
 
