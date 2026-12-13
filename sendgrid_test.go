@@ -18,7 +18,7 @@ import (
 	"time"
 
 	"github.com/sendgrid/rest"
-	"github.com/hanzoai/sendgrid-go/helpers/mail"
+	"hanzo.ai/sendgrid-go/helpers/mail"
 )
 
 var (

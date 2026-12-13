@@ -4,8 +4,8 @@ package main
 
 import (
 	"fmt"
-	"github.com/hanzoai/sendgrid-go"
-	"github.com/hanzoai/sendgrid-go/helpers/mail"
+	"hanzo.ai/sendgrid-go"
+	"hanzo.ai/sendgrid-go/helpers/mail"
 	//"../../.." // to test against the downloaded version
 	//"../../../../sendgrid-go/helpers/mail" // to test against the downloaded version
 	"os"
