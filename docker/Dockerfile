@@ -1,4 +1,4 @@
-FROM golang:1.9.1
+FROM golang:1.27.1
 
 ENV OAI_SPEC_URL="https://raw.githubusercontent.com/sendgrid/sendgrid-oai/master/oai_stoplight.json"
 WORKDIR /root

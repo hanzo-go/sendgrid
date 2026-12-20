@@ -1,6 +1,6 @@
 module hanzo.ai/sendgrid-go
 
-go 1.26.5
+go 1.27.1
 
 require github.com/sendgrid/rest v2.6.9+incompatible
 
